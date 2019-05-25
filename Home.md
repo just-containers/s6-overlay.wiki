@@ -1,3 +1,5 @@
+## NOTE: This Wiki is out-of-date. See `README.md` for up-to-date documentation.
+
 The s6-overlay-builder project is a series of init scripts and utilities to ease creating Docker images with [s6](http://skarnet.org/software/s6/) as a process supervisor.
 
 ## Quickstart
